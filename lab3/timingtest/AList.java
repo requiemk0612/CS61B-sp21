@@ -24,6 +24,16 @@ public class AList<Item> {
         size = 0;
     }
 
+    @SafeVarargs
+    public AList(Item... args) {
+        items = (Item[]) new Object[100];
+        size = 0;
+        for (Item arg : args) {
+            items[size] = arg;
+            size += 1;
+        }
+    }
+
     /** Resizes the underlying array to the target capacity. */
     private void resize(int capacity) {
         Item[] a = (Item[]) new Object[capacity];
