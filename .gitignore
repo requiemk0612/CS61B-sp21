@@ -390,3 +390,10 @@ tramp
 !byow/**/*.mp4
 !byow/**/*.gif
 !byow/**/*.wav
+
+# my own settings
+.vscode/
+!*.cpp
+!*.cc
+!*.h
+
