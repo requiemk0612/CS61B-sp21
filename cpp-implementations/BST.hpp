@@ -133,7 +133,7 @@ public:
     }
 
     bool empty() const {
-        return root == nullptr; //原先的树为什么不析构？
+        return root == nullptr;
     }
 
     bool search(const T& item) const {
