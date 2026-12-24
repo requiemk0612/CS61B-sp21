@@ -1,10 +1,7 @@
 #pragma once
 
-#include <iostream>
-#include <initializer_list> 
-#include <utility>
+#include <bits/stdc++.h>
 
-// 先不管深/浅copy了吧
 template <typename T>
 class LLRB {
 protected:
@@ -116,3 +113,4 @@ public:
 class RedBlackTree {
 
 };
+
