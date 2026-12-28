@@ -133,9 +133,27 @@ int fib_bottum_up(int n) {
     return memo[n];
 }
 
+vector<char> lcs_mn() {
+
+}
+
+vector<char> lcs_m_n() {
+
+}
+
+
+
 int main(int argc, char **argv) {
 
-    
+
+
+}
+
+/* result:
+
+*/
+
+
     /*
     for (int i = 1; i < argc; ++i) {
         int n = stoi(argv[i]);
@@ -153,8 +171,3 @@ int main(int argc, char **argv) {
         cout << "\n";
     }
     */
-}
-
-/* result:
-
-*/
